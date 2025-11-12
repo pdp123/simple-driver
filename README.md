@@ -1,0 +1,1 @@
+A simple project to understand how a device driver works, in this case we have done made a virtual device in userspace only as we are working on Windows, you can customize this code according to your needs
